@@ -1,0 +1,15 @@
+.maze { max-width: 47rem; margin: 0 auto; padding: 2rem 1.3rem 5rem; background: #fff; color: #151515; font: 1.05rem/1.6 Inter, Arial, sans-serif; }
+.maze .mast { border-bottom: 1px solid #222; padding-bottom: 1rem; font-weight: 700; }
+.maze .mast span { font-size: .9rem; font-weight: 400; margin-left: 1rem; }
+.maze h1 { font-size: clamp(2.1rem, 6vw, 3rem); font-weight: 650; line-height: 1.1; margin: 2.8rem 0 1.25rem; letter-spacing: -.035em; }
+.maze h2 { margin: 2.2rem 0 .4rem; font-size: 1.25rem; font-weight: 650; }
+.maze p { margin: .75rem 0; }
+.maze .intro { font-size: 1.16rem; }
+.maze a { color: inherit; text-decoration: underline; text-underline-offset: .18em; }
+.maze a:hover { text-decoration-thickness: 2px; }
+.maze .catalog { padding-left: 1.3rem; list-style: disc; }
+.maze .doclinks { display: flex; flex-wrap: wrap; gap: 1rem; border-top: 1px solid #888; margin-top: 3rem; padding-top: 1rem; }
+.maze code { overflow-wrap: anywhere; }
+.maze button { margin-top: 1rem; border: 1px solid #181818; border-radius: .2rem; padding: .6rem 1rem; background: #181818; color: #fff; cursor: pointer; }
+.maze button:focus-visible, .maze a:focus-visible { outline: 3px solid #444; outline-offset: 4px; }
+.maze .quiet { font-size: .94rem; }
